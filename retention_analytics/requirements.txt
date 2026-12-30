@@ -1,0 +1,8 @@
+catboost
+lifelines
+statsmodels
+scikit-learn>=1.5
+pandas
+matplotlib
+jupyter
+pytest
